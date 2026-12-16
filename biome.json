@@ -18,7 +18,10 @@
 		"rules": {
 			"preset": "recommended",
 			"nursery": {
-				"useTailwindSortedClasses": "warn"
+				"useTailwindSortedClasses": {
+					"level": "warn",
+					"fix": "safe"
+				}
 			}
 		}
 	},
