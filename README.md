@@ -1,46 +1,34 @@
-# Astro Starter Kit: Basics
+# ⚡ Plantilla Astro
 
-```sh
-pnpm create astro@latest -- --template basics
+Plantilla base de desarrollo rápido para sitios web modernos, construida sobre **Astro**, **Tailwind CSS**, **Iconify (Lucide)** y **Biome**.
+
+---
+
+## 🚀 Cómo Usar Esta Plantilla
+
+### 1. Clonar el proyecto con giget
+
+Ejecuta el siguiente comando para descargar una copia limpia sin historial git:
+
+```bash
+pnpm dlx giget gh:kyozApp/plantilla-astro mi-sitio
+cd mi-sitio
 ```
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+### 2. Instalar dependencias y configurar entorno
 
-## 🚀 Project Structure
-
-Inside of your Astro project, you'll see the following folders and files:
-
-```text
-/
-├── public/
-│   └── favicon.svg
-├── src
-│   ├── assets
-│   │   └── astro.svg
-│   ├── components
-│   │   └── Welcome.astro
-│   ├── layouts
-│   │   └── Layout.astro
-│   └── pages
-│       └── index.astro
-└── package.json
+```bash
+pnpm i
+cp .env.example .env
 ```
 
-To learn more about the folder structure of an Astro project, refer to [our guide on project structure](https://docs.astro.build/en/basics/project-structure/).
+### 3. Personalizar la plantilla
 
-## 🧞 Commands
+1. En **`package.json`**, actualiza el campo `"name"` con el nombre de tu proyecto.
+2. En **`.env`** y **`astro.config.mjs`**, actualiza `PUBLIC_SITE_URL` con la URL de tu sitio.
 
-All commands are run from the root of the project, from a terminal:
+---
 
-| Command                | Action                                           |
-| :--------------------- | :----------------------------------------------- |
-| `pnpm install`         | Installs dependencies                            |
-| `pnpm dev`             | Starts local dev server at `localhost:4321`      |
-| `pnpm build`           | Build your production site to `./dist/`          |
-| `pnpm preview`         | Preview your build locally, before deploying     |
-| `pnpm astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `pnpm astro -- --help` | Get help using the Astro CLI                     |
+## 📄 Licencia
 
-## 👀 Want to learn more?
-
-Feel free to check [our documentation](https://docs.astro.build) or jump into our [Discord server](https://astro.build/chat).
+Este proyecto se distribuye bajo la licencia [MIT](LICENSE).
