@@ -25,7 +25,7 @@ cp .env.example .env
 ### 3. Personalizar la plantilla
 
 1. En **`package.json`**, actualiza el campo `"name"` con el nombre de tu proyecto.
-2. En **`.env`** y **`astro.config.mjs`**, actualiza `PUBLIC_SITE_URL` con la URL de tu sitio.
+2. En **`.env`**, actualiza `PUBLIC_SITE_URL` con la URL de tu sitio.
 
 ---
 
